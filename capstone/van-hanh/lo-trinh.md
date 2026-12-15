@@ -1,8 +1,18 @@
-# Lộ trình 12 tháng · bản nhóm …
+# Lộ trình 12 tháng · bản nhóm ZEPHYRUS
 
-> Bảng việc theo quý ở `capstone/van-hanh/lo-trinh.csv`. Mức trưởng thành theo thang 1 tới 5 của Ngày 2.
+> Bảng việc theo quý ở `capstone/van-hanh/lo-trinh.csv` (Q1 = tháng 1–3/2027, Q4 = tháng 10–12/2027). Mức trưởng thành theo thang 1 tới 5 của Ngày 2.
 
-- Mức trưởng thành hiện tại (1 tới 5): …
-- Mức mục tiêu sau 12 tháng: …
-- Bằng chứng cho mức hiện tại: …
-- Ba việc nhóm chủ động KHÔNG làm trong 12 tháng này, và vì sao: …
+- Mức trưởng thành hiện tại (1 tới 5): 2, đã có văn bản và chức danh nhưng chưa áp dụng nhất quán.
+- Mức mục tiêu sau 12 tháng: 3, quy trình được định nghĩa và bắt buộc áp dụng, có bằng chứng.
+- Bằng chứng cho mức hiện tại: đã có RACI (`charter-v0.md` mục Vai trò), sổ đăng ký AI (`capstone/khung-ai/so-dang-ky-ai.csv`), chính sách (`capstone/khung-ai/chinh-sach-genai.md`). Chưa đạt 3 vì TD-07 lên sản xuất không có người duyệt và không kiểm thử lại (`du-lieu/nhat-ky-thay-doi.csv`); A05, A08, A11 đang chạy mà chưa kiểm định độc lập (sổ đăng ký AI); mô tả catalog được duyệt thật là 0/11 (`charter-v0.md` mục Glossary & catalog). Riêng chiều Chất lượng dữ liệu được chấm 4 ở `muc-truong-thanh.md`; mức chung lấy thấp hơn vì các chiều khác chưa chấm và vận hành AI còn hở.
+- Ba việc nhóm chủ động KHÔNG làm trong 12 tháng này, và vì sao: (1) chưa xin chứng nhận ISO/IEC 42001, chỉ đối chiếu khoảng trống, vì kiểm soát cơ bản chưa chạy đủ để có bằng chứng; (2) chưa cho Trợ lý CaseCo tự thực hiện giao dịch (hoàn tiền, đổi tài khoản), vì kiểm soát đọc dữ liệu còn chưa vững; (3) chưa đưa A05, A08, A10 ra dùng ở EU trước khi xong đánh giá sự phù hợp, vì cả ba thuộc rủi ro cao theo EU AI Act.
+
+## Năm ưu tiên (dùng cho phần bảo vệ)
+
+| # | Việc | Chủ | Hạn |
+|---:|---|---|---|
+| 1 | Cổng phát hành bắt buộc | Trưởng phòng Rủi ro AI | 21/01/2027 |
+| 2 | Cảnh báo truy xuất hồ sơ khác chủ | Trưởng nhóm An ninh thông tin | 25/01/2027 |
+| 3 | Phụ lục hợp đồng NovaLM (7 điều khoản) | Trưởng phòng Pháp chế | 31/03/2027 |
+| 4 | Kiểm định độc lập A05, A08, A11 | Trưởng phòng Rủi ro AI | 31/03/2027 |
+| 5 | Kiểm định và đánh giá sự phù hợp DriverFast (A10) | Trưởng phòng Rủi ro AI | 30/09/2027 |
