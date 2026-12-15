@@ -63,8 +63,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @thanhnt-da
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Mình gom capstone từ các repo Ngày 2–12: mỗi mục Charter nằm ở repo của ngày đó, nên mình lấy bản mới nhất của từng mục (Ngày 10, 11, 12) và chép các sản phẩm ngày vào `capstone/`. Khi đọc lại, mình tìm và sửa ba chỗ không khớp: Charter ghi 11 hệ thống AI trong khi danh mục chỉ còn 7, tập dữ liệu DriverFast có ba chủ khác nhau, và A05 có hai chủ. Mình điền `bao-ve.md` mục 1–3, làm slide v1, điền mục "Phạm vi và mục tiêu" của Charter, và gộp hai PR của Dũng (có sửa một xung đột). Mình dùng trợ lý AI để soạn nháp và đối chiếu file; số liệu lấy từ repo của nhóm.
+- Điều học được: Mỗi ngày đúng một mình chưa đủ: cùng một hệ thống hay tập dữ liệu có thể mang chủ khác nhau ở các file khác nhau, và hội đồng sẽ hỏi đúng chỗ đó. Một chủ phải là một chức danh, ghi giống nhau ở mọi file. Khi chưa có số hay chưa kiểm văn bản gốc (chi phí, điều luật), ghi rõ "chưa có" kèm hạn bổ sung thay vì đoán.
+
 ### @aialphaproduct
 
 - Việc đã làm:
