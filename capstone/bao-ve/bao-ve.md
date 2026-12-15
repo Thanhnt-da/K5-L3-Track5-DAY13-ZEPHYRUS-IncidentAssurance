@@ -18,7 +18,7 @@
 | Sự cố hôm nay đã dạy gì | 1 | @hann1holic | TD-07 đưa cấu hình c7 lên sản xuất khi thiếu người duyệt và thiếu kiểm thử lại; trợ lý đọc hồ sơ khách khác 12 lượt, lộ dữ liệu của 10 khách, 42 giờ 28 phút trước khi bị phát hiện; framework lẽ ra chặn ở cổng quản lý thay đổi TD (`khung-ai/ma-tran-kiem-soat.csv`) và KPI "Thay đổi rào chắn thiếu phê duyệt hoặc kiểm thử" (`van-hanh/kpi.csv`). |
 | Hiện trạng và rủi ro của CaseCo | 1 | @dungtran16042003-afk | CaseCo có 7 hệ thống AI, 4 hệ thống tác động cao (A05, A08, A10, A11); A05, A08, A10 là rủi ro cao theo EU AI Act nhưng `THAP` theo Luật 134; mức trưởng thành governance từ 1 (chính sách) tới 4 (chất lượng dữ liệu) theo `van-hanh/muc-truong-thanh.md`. |
 | Framework: vai trò, chính sách, kiểm soát | 2 | @thanhnt-da | Mỗi khối trong `van-hanh/charter-v0.md` ghi quyết định, chức danh quyết, control, bằng chứng và chỉ số: dữ liệu (owner theo RACI), AI (Ủy ban Quản trị AI do Giám đốc Rủi ro chủ trì, năm cổng G1–G5), AI tạo sinh (bốn rào chắn và truy xuất theo quyền), sự cố (một chỉ huy có quyền dừng, thông báo trong 72 giờ). |
-| Năm ưu tiên | 1 | @dungtran16042003-afk | … |
+| Năm ưu tiên | 1 | @dungtran16042003-afk | Năm việc trong `van-hanh/lo-trinh.csv`: cổng phát hành bắt buộc và cảnh báo truy xuất hồ sơ khác chủ (tháng 1/2027), phụ lục hợp đồng NovaLM và kiểm định độc lập A05, A08, A11 (trước 31/03/2027), kiểm định DriverFast (trước 30/09/2027). |
 | Chi phí và chỉ số | 1 | @hann1holic | … |
 | Quyết định cần lãnh đạo ký | 1 | @aialphaproduct | Xin Chủ tịch Hội đồng quản trị ký quy định: không thay đổi cấu hình hay rào chắn nào của hệ thống AI được lên sản xuất khi thiếu phê duyệt của Trưởng phòng Rủi ro AI và kết quả kiểm thử đạt trên đúng cấu hình đó, hiệu lực trước 21/01/2027. |
 
