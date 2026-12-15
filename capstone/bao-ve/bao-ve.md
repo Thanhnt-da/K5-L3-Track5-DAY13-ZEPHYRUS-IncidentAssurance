@@ -35,15 +35,21 @@
 
 > Ghi trong lúc hỏi đáp, sửa lại sau buổi. Ít nhất ba câu. Ghi cả câu nhóm chưa trả lời được.
 
+Lớp không tổ chức phiên bảo vệ trước hội đồng, nên nhóm không có câu hỏi của hội đồng hay nhóm phản biện để ghi. Ba dòng dưới là ba câu hỏi chung mà hội đồng hỏi mọi nhóm (`docs/handouts/32-bao-ve-capstone.md`, mục "Ba câu hỏi chung"); nhóm tự trả lời, không phải câu hỏi thật của hội đồng.
+
 | # | Câu hỏi | Nhóm đã trả lời | Sau buổi, nhóm trả lời lại thế nào |
 |---:|---|---|---|
-| 1 | … | … | … |
-| 2 | … | … | … |
-| 3 | … | … | … |
+| 1 | Trách nhiệm: nếu trợ lý làm lộ dữ liệu lần nữa vào tháng sau, chức danh nào chịu trách nhiệm, và control nào lẽ ra phải chặn? | Không có phiên hỏi đáp. Câu trả lời chuẩn bị ở mục 3: Giám đốc Chăm sóc khách hàng, chủ hệ thống Trợ lý CaseCo; control là truy xuất theo quyền và cổng quản lý thay đổi TD. | Giữ câu trả lời. Bổ sung: Charter mục "Bảo đảm và sự cố" và `van-hanh/so-tay-su-co.md` mục 2 nay ghi cùng một lệnh tắt: Giám đốc Chăm sóc khách hàng hoặc người trực tắt trợ lý trong 15 phút, chỉ huy sự cố và Trưởng phòng Rủi ro AI được yêu cầu tắt. |
+| 2 | Chi phí: năm đầu framework tốn bao nhiêu (người, tiền, thời gian), lấy từ ngân sách nào? | Không có phiên hỏi đáp. Câu trả lời chuẩn bị ở mục 3: chỉ có phần người và thời gian, chưa có số tiền. | Phần người và thời gian đã ghi ở `van-hanh/lo-trinh.md` mục "Chi phí năm đầu": 14 việc (Q1 6, Q2 4, Q3 2, Q4 2), 6 chức danh chủ. **Chưa trả lời được phần tiền và nguồn ngân sách**: thiếu đơn giá người-ngày nội bộ và báo giá bên ngoài cho kiểm định độc lập A05, A08, A11 và đánh giá sự phù hợp DriverFast. |
+| 3 | Pháp lý: văn bản nào bắt buộc CaseCo làm việc ưu tiên số 1, và nhóm đã kiểm ở nguồn nào? | Không có phiên hỏi đáp. Câu trả lời chuẩn bị ở mục 3: không văn bản nào nhóm biết bắt buộc riêng cổng phát hành; nghĩa vụ gắn với sự cố là Luật 91/2025/QH15 Điều 23 và Nghị định 356/2025/NĐ-CP. | Giữ câu trả lời. **Vẫn chưa đối chiếu văn bản gốc**: nguồn duy nhất nhóm đã đọc là bản tóm tắt dạy học `du-lieu/tom-tat-su-co.md` mục 3, nên số điều chỉ dùng như bản tóm tắt ghi. |
 
 ## 5. Việc đã sửa sau bảo vệ
 
+Không có phiên bảo vệ, nên góp ý dưới đây lấy từ diễn tập Lab 13 và từ lần nhóm tự rà capstone sau diễn tập.
+
 | Góp ý (từ hội đồng, nhóm phản biện hoặc diễn tập) | Đã sửa ở file nào | Chưa sửa thì vì sao |
 |---|---|---|
-| … | … | … |
-| … | … | … |
+| Diễn tập Bước 5: nguyên nhân gốc là quy trình phát hành không gắn phê duyệt và kết quả kiểm thử với cấu hình thật được triển khai (TD-07). | `van-hanh/lo-trinh.csv` (việc Q1 "Cổng phát hành bắt buộc"), `van-hanh/kpi.csv` (chỉ số "Thay đổi rào chắn thiếu phê duyệt hoặc kiểm thử"), `ngay-13/hanh-dong.csv` hành động 1. | Đã sửa. |
+| Tự rà sau diễn tập: sổ tay sự cố và Charter ghi khác nhau ai gửi thông báo và ai được tắt trợ lý. | `van-hanh/so-tay-su-co.md` mục 2 và 4, khớp với `van-hanh/charter-v0.md` mục "Bảo đảm và sự cố" (PR #11). | Đã sửa. |
+| Tự rà: Charter còn khối hướng dẫn của mẫu, mục "Phạm vi và mục tiêu" còn trống và hai link Ngày 12 hỏng. | `van-hanh/charter-v0.md` (commit e44c9bb). | Đã sửa. |
+| Tự rà: chi phí năm đầu chưa có số tiền và nguồn ngân sách. | `van-hanh/lo-trinh.md` mục "Chi phí năm đầu" (phần người và thời gian). | Chưa sửa phần tiền: thiếu đơn giá người-ngày nội bộ, báo giá bên ngoài và quyết định nguồn ngân sách; mục này ghi rõ ai cung cấp từng thứ. |
