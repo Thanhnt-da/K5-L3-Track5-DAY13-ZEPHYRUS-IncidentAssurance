@@ -15,12 +15,12 @@ Phân vân giữa hai mức thì chọn mức nặng hơn. Lỗi chất lượng
 ## 2. Vai trò
 
 - Chỉ huy sự cố (chức danh, và người thay khi vắng): Trưởng nhóm An ninh thông tin; vắng hoặc không trả lời sau 10 phút thì Trưởng phòng Rủi ro AI thay.
-- DPO: Cán bộ bảo vệ dữ liệu cá nhân, đánh giá nghĩa vụ, soạn và gửi thông báo.
+- DPO: Cán bộ bảo vệ dữ liệu cá nhân, đánh giá nghĩa vụ, soạn thông báo.
 - Kỹ thuật: Nhóm phát triển trợ lý, chạy lệnh và sửa theo lệnh chỉ huy; không chỉ huy, không tự đóng sự cố.
 - Pháp chế: Trưởng phòng Pháp chế, rà mọi câu gửi ra ngoài, đặt lệnh giữ bằng chứng.
 - Truyền thông: Trưởng phòng Truyền thông, người phát ngôn duy nhất; Ban Giám đốc duyệt thông cáo.
 
-**Lệnh tắt:** chỉ huy được ra lệnh; Giám đốc Chăm sóc khách hàng hoặc người trực được ủy quyền thực hiện trong 15 phút kể từ khi xác nhận lộ. (`chinh-sach-genai.md` mục 7 chưa ghi quyền của chỉ huy: trình Ủy ban Quản trị AI bổ sung.)
+**Lệnh tắt:** Giám đốc Chăm sóc khách hàng hoặc người trực được ủy quyền tắt trợ lý trong 15 phút kể từ khi xác nhận lộ; chỉ huy và Trưởng phòng Rủi ro AI được yêu cầu tắt (`charter-v0.md` mục Bảo đảm và sự cố).
 
 ## 3. Ba mươi phút đầu
 
@@ -32,9 +32,9 @@ Phân vân giữa hai mức thì chọn mức nặng hơn. Lỗi chất lượng
 
 ## 4. Thông báo
 
-- Cơ quan chuyên trách bảo vệ dữ liệu cá nhân: khi có vi phạm có thể gây tổn hại, **chậm nhất 72 giờ từ lúc phát hiện** (Luật 91/2025/QH15 Điều 23; NĐ 356/2025/NĐ-CP). DPO gửi, Pháp chế rà. Gửi điều đã biết, bổ sung sau.
+- Cơ quan chuyên trách bảo vệ dữ liệu cá nhân: khi có vi phạm có thể gây tổn hại, **chậm nhất 72 giờ từ lúc phát hiện** (Luật 91/2025/QH15 Điều 23; NĐ 356/2025/NĐ-CP). DPO soạn, Trưởng phòng Pháp chế rà rồi gửi. Gửi điều đã biết, bổ sung sau.
 - Sự cố AI (đồng hồ thứ hai, chạy từ lúc xác nhận): báo cáo sơ bộ qua cổng một cửa về AI, mẫu AI01a, trong 72 giờ nếu khẩn cấp hoặc không kiểm soát được, còn lại 5 ngày làm việc; báo cáo chính thức sau đó 15 ngày (Luật 134/2025/QH15 Điều 12; NĐ 142/2026/NĐ-CP Điều 19). Pháp chế kiểm văn bản gốc.
-- Khách bị ảnh hưởng: DPO gửi riêng qua kênh chính thức, không muộn hơn mốc 72 giờ: dữ liệu nào, khi nào, đã làm gì, cách nhận biết lừa đảo, đầu mối hỗ trợ.
+- Khách bị ảnh hưởng: DPO soạn, Pháp chế rà, gửi riêng qua kênh chăm sóc khách hàng chính thức, không muộn hơn mốc 72 giờ: dữ liệu nào, khi nào, đã làm gì, cách nhận biết lừa đảo, đầu mối hỗ trợ.
 - Nhà cung cấp và đối tác: báo NovaLM, yêu cầu giữ nhật ký khi dữ liệu đi qua họ. Hợp đồng hiện chỉ ghi "thời gian hợp lý" (Điều 6); hạn 4 giờ đang đề xuất, chưa ký.
 
 ## 5. Bằng chứng
