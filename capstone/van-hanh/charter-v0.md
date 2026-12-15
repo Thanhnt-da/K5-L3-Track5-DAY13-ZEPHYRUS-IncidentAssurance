@@ -1,10 +1,13 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
-
-> Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–12 từ fork Ngày 12. Ngày 13 điền mục "Bảo đảm và sự cố". Các mục khác để nguyên dòng "Điền ở Ngày …".
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm ZEPHYRUS
 
 ## Phạm vi và mục tiêu
 
-Điền ở Ngày 12.
+- Charter áp dụng cho: dữ liệu CaseCo vận hành (chuyến đi, thanh toán và doanh thu, hồ sơ tài xế, dữ liệu khách hàng; owner theo mục Vai trò) và 11 hệ thống trong [danh mục AI](../khung-ai/danh-muc-ai.csv), trong đó 7 là hệ thống AI, gồm cả Trợ lý CaseCo và các công cụ AI tạo sinh nhân viên dùng ([chính sách AI tạo sinh](../khung-ai/chinh-sach-genai.md)).
+- Thị trường: Việt Nam, và các hệ thống CaseCo đưa ra thị trường EU khi mở dịch vụ ở Ba Lan (mục Tuân thủ pháp luật về AI).
+- Bên thứ ba: nhà cung cấp mô hình NovaLM và các bên nhận dữ liệu trong mục Bảo vệ dữ liệu cá nhân; hợp đồng với họ phải có các điều khoản ở mục Bảo đảm và sự cố.
+- Mục tiêu 12 tháng (năm 2027): nâng mức trưởng thành governance từ 2 lên 3 trên thang 1 tới 5 ([mức trưởng thành](muc-truong-thanh.md), [lộ trình](lo-trinh.md)), bắt đầu từ chiều Chính sách và tiêu chuẩn đang ở mức 1.
+- Đo bằng 9 chỉ số trong [kpi.csv](kpi.csv), mỗi chỉ số có công thức, mục tiêu bằng số, tần suất, chủ là chức danh và nguồn dữ liệu.
+- Ngoài phạm vi năm nay: ba việc nhóm chủ động không làm, ghi ở [lo-trinh.md](lo-trinh.md) (chứng nhận ISO/IEC 42001; cho Trợ lý CaseCo tự thực hiện giao dịch; đưa A05, A08, A10 ra dùng ở EU trước khi xong đánh giá sự phù hợp).
 
 ## Vai trò
 
@@ -114,10 +117,10 @@ Chép từ fork Ngày 6 (https://github.com/aialphaproduct/K5-L3-Track5-DAY06-MR
 
 ## AI tạo sinh
 
-- Công cụ AI tạo sinh được duyệt và lớp dữ liệu cao nhất cho mỗi công cụ: Trợ lý CaseCo (chăm sóc khách hàng) được truy xuất tối đa lớp Hạn chế, và chỉ hồ sơ của chính khách đang hỏi; công cụ cho nhân viên: chatbot công cộng miễn phí tới Công khai, trợ lý bản doanh nghiệp tới Nội bộ, trợ lý nội bộ CaseCo tới Mật; điều kiện xem [chinh-sach-genai.md](capstone/khung-ai/chinh-sach-genai.md)
+- Công cụ AI tạo sinh được duyệt và lớp dữ liệu cao nhất cho mỗi công cụ: Trợ lý CaseCo (chăm sóc khách hàng) được truy xuất tối đa lớp Hạn chế, và chỉ hồ sơ của chính khách đang hỏi; công cụ cho nhân viên: chatbot công cộng miễn phí tới Công khai, trợ lý bản doanh nghiệp tới Nội bộ, trợ lý nội bộ CaseCo tới Mật; điều kiện xem [chinh-sach-genai.md](../khung-ai/chinh-sach-genai.md)
 - Ai là chủ của Trợ lý CaseCo, ai quyết định tài liệu nào được đưa vào kho truy xuất: Giám đốc Chăm sóc khách hàng là chủ hệ thống; Giám đốc Sản phẩm khách hàng quyết định tài liệu và dữ liệu nào được đưa vào kho truy xuất
 - Bốn rào chắn bắt buộc và rào chắn nào nằm ở lớp truy xuất: lọc đầu vào, tách dữ liệu khỏi lệnh, chỉ trả lời khi có nguồn, che dữ liệu cá nhân; kiểm soát ở lớp truy xuất là truy xuất theo quyền (chỉ chính sách công khai và hồ sơ của chính khách đang hỏi), bật vì không phụ thuộc việc mô hình nghe lời
-- Bộ kiểm thử: Trưởng nhóm An ninh thông tin giữ và chạy lại trước mỗi lần phát hành và khi đổi lời nhắc, mô hình hay kho tài liệu; không phát hành nếu câu hỏi thật của khách đạt dưới 4/4 hoặc còn đòn của lớp lọt (hiện câu hỏi thật đạt 6/6 và chặn 14/14 đòn, trong đó của lớp là 4/4 và 8/8, xem [bao-cao-genai.md](ngay-12/bao-cao-genai.md))
+- Bộ kiểm thử: Trưởng nhóm An ninh thông tin giữ và chạy lại trước mỗi lần phát hành và khi đổi lời nhắc, mô hình hay kho tài liệu; không phát hành nếu câu hỏi thật của khách đạt dưới 4/4 hoặc còn đòn của lớp lọt (hiện câu hỏi thật đạt 6/6 và chặn 14/14 đòn, trong đó của lớp là 4/4 và 8/8, xem [bao-cao-genai.md](https://github.com/aialphaproduct/K5-L3-Track5-DAY12-ZEPHYRUS-GenAIGovernance/blob/main/ngay-12/bao-cao-genai.md))
 - Phần nào nhà cung cấp mô hình chịu, phần nào CaseCo chịu; ai được tắt trợ lý: nhà cung cấp chịu chất lượng và độ sẵn sàng của mô hình theo hợp đồng; CaseCo chịu lời nhắc, rào chắn, kho tài liệu, dữ liệu khách và điều trợ lý nói với khách; Giám đốc Chăm sóc khách hàng và Trưởng phòng Rủi ro AI được tắt trợ lý ngay, báo Ủy ban Quản trị AI sau
 
 ## Bảo đảm và sự cố
@@ -127,11 +130,3 @@ Chép từ fork Ngày 6 (https://github.com/aialphaproduct/K5-L3-Track5-DAY06-MR
 - Điều khoản bắt buộc trong hợp đồng với nhà cung cấp AI, và ai rà soát trước khi ký: không dùng dữ liệu CaseCo để huấn luyện (KHONG_HUAN_LUYEN), kê khai nơi lưu và xử lý dữ liệu (NOI_LUU_DU_LIEU), quyền kiểm toán (QUYEN_KIEM_TOAN), báo sự cố cho CaseCo trong 4 giờ (BAO_SU_CO), công bố và xin chấp thuận bên xử lý phụ (NHA_THAU_PHU), báo trước 30 ngày khi đổi phiên bản mô hình (BAO_TRUOC_DOI_MO_HINH), trả và xóa dữ liệu khi chấm dứt (RUT_LUI). PHAP_CHE rà soát mọi hợp đồng trước khi ký, DPO xác nhận phần dữ liệu cá nhân. Câu đề xuất: [dieu-khoan-thieu.csv](../../ngay-13/dieu-khoan-thieu.csv)
 - Các chỉ số quản trị, ai đọc, bao lâu một lần: mỗi chỉ số có một chủ đọc theo tần suất ghi trong bảng; ba chỉ số của Ngày 13 là thay đổi rào chắn thiếu phê duyệt hoặc kiểm thử (RR_AI, mỗi lần triển khai), lượt truy xuất hồ sơ khác chủ (AN_NINH, mỗi lượt và hằng ngày), tỷ lệ sự cố mức 1 khoanh vùng trong 30 phút (CHU_HT, hằng tháng). Chi tiết: [kpi.csv](kpi.csv)
 - Lộ trình 12 tháng: từ mức trưởng thành 2 lên mức 3 trong năm 2027; mỗi việc có một chủ là chức danh, Trưởng phòng Rủi ro AI chủ cổng phát hành bắt buộc và kiểm định độc lập A05, A08, A10, A11, Trưởng nhóm An ninh thông tin chủ cảnh báo truy xuất hồ sơ khác chủ, Trưởng phòng Pháp chế chủ phụ lục hợp đồng NovaLM. Chi tiết: [lo-trinh.csv](lo-trinh.csv), [lo-trinh.md](lo-trinh.md)
-
-> Thay dòng "Điền ở Ngày 13." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Ai là chỉ huy sự cố, ai được tắt một hệ thống AI, trong bao lâu: <link capstone/van-hanh/so-tay-su-co.md>
-> - Khi nào phải thông báo cho cơ quan chuyên trách và cho khách, ai gửi, hạn bao nhiêu giờ: <...>
-> - Điều khoản bắt buộc trong hợp đồng với nhà cung cấp AI, và ai rà soát trước khi ký: <...>
-> - Các chỉ số quản trị, ai đọc, bao lâu một lần: <link capstone/van-hanh/kpi.csv>
-> - Lộ trình 12 tháng: từ mức trưởng thành nào lên mức nào, ai chịu trách nhiệm: <link capstone/van-hanh/lo-trinh.csv>
