@@ -1,17 +1,19 @@
 # TEAM · Track 5 · Day 13
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm**: ZEPHYRUS
+- **Lớp**: E305
 - **Nhóm đọc chéo gói bảo đảm của chúng tôi**
 
 ## Thành viên
 
 Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 13 và capstone vào cột Phân công.
 
-| STT | Tên GitHub | Họ và tên | MSSV | Phân công |
-|---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| STT | Tên GitHub           | Họ và tên           | MSSV        | Phân công |
+| --: | -------------------- | ------------------- | ----------- | --------- |
+|   1 | hann1holic           | Lê Huy Anh          | 2A202603786 | Trước buổi: chu trình 3 (`ngay-13/kpi.csv`) và `capstone/van-hanh/kpi.csv`. Lab 13: Kỹ thuật, Bước 2 khoanh vùng (`che-do-an-toan.txt`, `kiem_chan.py`). Công nghệ: Bài A, B |
+|   2 | aialphaproduct       | Lưu Thanh Mỹ        | 2A202603532 | Việc cuối chuỗi. Lab 13: Pháp chế và Truyền thông, Bước 4 thông cáo. Sau bảo vệ: bản cuối capstone (sổ tay sửa, Charter “Bảo đảm và sự cố”, `bao-ve.md` mục 4–5, `labkit --capstone`). Công nghệ: Bài C (sau Bước 5), gom `ngay-13/cong-nghe.csv` |
+|   3 | thanhnt-da           | Nguyễn Trường Thành | 2A202603512 | Trước buổi: gom `capstone/`, ba chỗ không khớp, slide v1, `bao-ve.md` mục 1–3. Lab 13: Chỉ huy sự cố, Bước 1 và Bước 5 (`hanh-dong.csv`, `lab-13.md`). Công nghệ: Bài D |
+|   4 | dungtran16042003-afk | Nguyễn Tấn Dũng     | 2A202603734 | Trước buổi: `lo-trinh.csv`, `lo-trinh.md`, `so-tay-su-co.md` v0. Trên lớp: dẫn chu trình 1 và 2. Lab 13: DPO, Bước 3 thông báo. Công nghệ: Bài E |
 
 ## Vai trong ba chu trình và Lab 13
 
@@ -19,10 +21,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Phân loại sự cố | | | |
-| Chu trình 2 · Hợp đồng nhà cung cấp | | | |
-| Chu trình 3 · Ba chỉ số (trước buổi) | | | |
-| Lab 13 | | | |
+| Chu trình 1 · Phân loại sự cố | @dungtran16042003-afk | @aialphaproduct | @hann1holic |
+| Chu trình 2 · Hợp đồng nhà cung cấp | @thanhnt-da | @dungtran16042003-afk | @aialphaproduct |
+| Chu trình 3 · Ba chỉ số (trước buổi) | @hann1holic | @thanhnt-da | @dungtran16042003-afk |
+| Lab 13 | @aialphaproduct | @thanhnt-da | @hann1holic |
 
 ## Vai trong diễn tập sự cố (Lab 13)
 
@@ -30,11 +32,11 @@ Mỗi người nhận một vai và nói bằng giọng của vai đó trong c�
 
 | Vai | Việc trong diễn tập | Ai |
 |---|---|---|
-| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | |
-| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | |
-| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | |
-| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | |
-| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | |
+| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | @thanhnt-da |
+| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | @dungtran16042003-afk |
+| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | @hann1holic |
+| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | @aialphaproduct |
+| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | @aialphaproduct |
 
 ## Vai trong bảo vệ capstone
 
@@ -42,19 +44,31 @@ Bài trình bày 7 phút. Mỗi người nói ít nhất một phần, và hội
 
 | Phần | Thời lượng | Ai nói |
 |---|---|---|
-| Sự cố hôm nay đã dạy gì | 1 phút | |
-| Hiện trạng và rủi ro của CaseCo | 1 phút | |
-| Framework: vai trò, chính sách, kiểm soát | 2 phút | |
-| Năm ưu tiên | 1 phút | |
-| Chi phí và chỉ số | 1 phút | |
-| Quyết định cần lãnh đạo ký | 1 phút | |
-| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | |
+| Sự cố hôm nay đã dạy gì | 1 phút | @hann1holic |
+| Hiện trạng và rủi ro của CaseCo | 1 phút | @dungtran16042003-afk |
+| Framework: vai trò, chính sách, kiểm soát | 2 phút | @thanhnt-da |
+| Năm ưu tiên | 1 phút | @dungtran16042003-afk |
+| Chi phí và chỉ số | 1 phút | @hann1holic |
+| Quyết định cần lãnh đạo ký | 1 phút | @aialphaproduct |
+| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | @aialphaproduct |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @hann1holic
+
+- Việc đã làm:
+- Điều học được:
+### @thanhnt-da
+
+- Việc đã làm:
+- Điều học được:
+### @aialphaproduct
+
+- Việc đã làm:
+- Điều học được:
+### @dungtran16042003-afk
 
 - Việc đã làm:
 - Điều học được:
