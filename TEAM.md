@@ -68,7 +68,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @aialphaproduct
 
-- Việc đã làm:
+- Việc đã làm: Mình phụ trách mục "Bảo đảm và sự cố" trong Charter (`capstone/van-hanh/charter-v0.md`). Mình chọn phân vai theo `du-lieu/vai-tro.csv`: AN_NINH chỉ huy, CHU_HT tắt trợ lý, UB_AI duyệt cho chạy lại, DPO soạn và Pháp chế rà thông báo. Mình chốt mốc khoanh vùng 30 phút, thông báo cho cơ quan và cho khách trong 72 giờ, và đưa bảy điều khoản bắt buộc với NovaLM vào Charter. Khi gộp với sổ tay của Dũng, mình sửa Charter cho khớp mốc tắt 15 phút và thêm ý lộ trình 12 tháng.
 - Điều học được:
 ### @dungtran16042003-afk
 
