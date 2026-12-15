@@ -71,5 +71,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Điều học được:
 ### @dungtran16042003-afk
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Mình phụ trách lộ trình 12 tháng, sổ tay sự cố và lời nói cho hai phần bảo vệ (hiện trạng và rủi ro, năm ưu tiên). Mình dùng trợ lý AI soạn nháp, số liệu lấy từ nhật ký, Charter và sổ đăng ký AI của nhóm. Khi làm sổ tay, mình thấy ba mốc khoanh vùng khác nhau giữa Ngày 4, Ngày 12 và Ngày 13 (12 giờ, 15 phút, 30 phút) nên ghi rõ mốc nào dùng khi nào.
+- Điều học được: Có chính sách chưa đủ, TD-07 vẫn lên sản xuất khi chưa ai duyệt. Kiểm soát phải chặn được ngay ở bước phát hành và để lại bằng chứng. Đồng hồ 72 giờ tính từ lúc phát hiện, không phải từ lúc lộ lần đầu.
