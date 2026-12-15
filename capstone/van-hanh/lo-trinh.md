@@ -16,3 +16,8 @@
 | 3 | Phụ lục hợp đồng NovaLM (7 điều khoản) | Trưởng phòng Pháp chế | 31/03/2027 |
 | 4 | Kiểm định độc lập A05, A08, A11 | Trưởng phòng Rủi ro AI | 31/03/2027 |
 | 5 | Kiểm định và đánh giá sự phù hợp DriverFast (A10) | Trưởng phòng Rủi ro AI | 30/09/2027 |
+
+## Chi phí năm đầu
+
+- Người và thời gian (đếm từ `lo-trinh.csv`): 14 việc, 6 việc ở Q1, 4 ở Q2, 2 ở Q3, 2 ở Q4; 6 chức danh chủ (Trưởng phòng Rủi ro AI 6 việc, Trưởng nhóm An ninh thông tin 2, DPO 2, Giám đốc Sản phẩm khách hàng 2, Trưởng phòng Pháp chế 1, Giám đốc Chăm sóc khách hàng 1). Số người-ngày mỗi việc chưa ước tính.
+- Tiền: chưa có số. Thiếu ba thứ: đơn giá người-ngày nội bộ, báo giá bên ngoài cho kiểm định độc lập A05, A08, A11 (Q1) và đánh giá sự phù hợp DriverFast (Q3), và nguồn ngân sách. Trưởng phòng Rủi ro AI lấy báo giá, Ban Giám đốc chọn nguồn ngân sách. Nhóm bổ sung số vào mục này trước 23:59 ngày học.
