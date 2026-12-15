@@ -15,19 +15,19 @@
 
 | Phần | Phút | Ai nói | Một câu chính |
 |---|---|---|---|
-| Sự cố hôm nay đã dạy gì | 1 | @hann1holic | … |
-| Hiện trạng và rủi ro của CaseCo | 1 | @dungtran16042003-afk | … |
-| Framework: vai trò, chính sách, kiểm soát | 2 | @thanhnt-da | … |
+| Sự cố hôm nay đã dạy gì | 1 | @hann1holic | TD-07 đưa cấu hình c7 lên sản xuất khi thiếu người duyệt và thiếu kiểm thử lại; trợ lý đọc hồ sơ khách khác 12 lượt, lộ dữ liệu của 10 khách, 42 giờ 28 phút trước khi bị phát hiện; framework lẽ ra chặn ở cổng quản lý thay đổi TD (`khung-ai/ma-tran-kiem-soat.csv`) và KPI "Thay đổi rào chắn thiếu phê duyệt hoặc kiểm thử" (`van-hanh/kpi.csv`). |
+| Hiện trạng và rủi ro của CaseCo | 1 | @dungtran16042003-afk | CaseCo có 7 hệ thống AI, 4 hệ thống tác động cao (A05, A08, A10, A11); A05, A08, A10 là rủi ro cao theo EU AI Act nhưng `THAP` theo Luật 134; mức trưởng thành governance từ 1 (chính sách) tới 4 (chất lượng dữ liệu) theo `van-hanh/muc-truong-thanh.md`. |
+| Framework: vai trò, chính sách, kiểm soát | 2 | @thanhnt-da | Mỗi khối trong `van-hanh/charter-v0.md` ghi quyết định, chức danh quyết, control, bằng chứng và chỉ số: dữ liệu (owner theo RACI), AI (Ủy ban Quản trị AI do Giám đốc Rủi ro chủ trì, năm cổng G1–G5), AI tạo sinh (bốn rào chắn và truy xuất theo quyền), sự cố (một chỉ huy có quyền dừng, thông báo trong 72 giờ). |
 | Năm ưu tiên | 1 | @dungtran16042003-afk | … |
 | Chi phí và chỉ số | 1 | @hann1holic | … |
-| Quyết định cần lãnh đạo ký | 1 | @aialphaproduct | … |
+| Quyết định cần lãnh đạo ký | 1 | @aialphaproduct | Xin Chủ tịch Hội đồng quản trị ký quy định: không thay đổi cấu hình hay rào chắn nào của hệ thống AI được lên sản xuất khi thiếu phê duyệt của Trưởng phòng Rủi ro AI và kết quả kiểm thử đạt trên đúng cấu hình đó, hiệu lực trước 21/01/2027. |
 
 ## 3. Slide và quyết định cần ký
 
 - Slide (file trong `capstone/bao-ve/` hoặc link xem được không cần đăng nhập): …
-- Quyết định nhóm xin lãnh đạo CaseCo ký hôm nay (một câu, có người ký, có hạn): …
+- Quyết định nhóm xin lãnh đạo CaseCo ký hôm nay (một câu, có người ký, có hạn): Chủ tịch Hội đồng quản trị ký quy định không thay đổi cấu hình hay rào chắn nào của hệ thống AI được lên sản xuất khi thiếu phê duyệt của Trưởng phòng Rủi ro AI và kết quả kiểm thử đạt trên đúng cấu hình đó, hiệu lực trước 21/01/2027 (hành động 1 trong `ngay-13/hanh-dong.csv`).
 - Câu trả lời đã chuẩn bị cho ba câu hỏi chung:
-  - Ai chịu trách nhiệm khi trợ lý làm lộ dữ liệu lần nữa: …
+  - Ai chịu trách nhiệm khi trợ lý làm lộ dữ liệu lần nữa: Giám đốc Chăm sóc khách hàng, chủ hệ thống Trợ lý CaseCo (`van-hanh/charter-v0.md`, mục "AI tạo sinh"). Control lẽ ra chặn là truy xuất theo quyền (chỉ hồ sơ của khách đang hỏi) cùng cổng quản lý thay đổi TD (`khung-ai/ma-tran-kiem-soat.csv`); TD-07 tắt truy xuất theo quyền khi thiếu duyệt và kiểm thử. KPI "Lượt truy xuất hồ sơ khác chủ" (`van-hanh/kpi.csv`) báo Giám đốc An ninh thông tin và DPO ngay từ lượt đầu.
   - Năm đầu tốn bao nhiêu, lấy từ ngân sách nào: …
   - Luật nào bắt buộc CaseCo làm việc ưu tiên số 1, và nhóm đã kiểm ở nguồn nào: …
 
