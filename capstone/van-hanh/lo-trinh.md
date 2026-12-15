@@ -2,9 +2,9 @@
 
 > Bảng việc theo quý ở `capstone/van-hanh/lo-trinh.csv` (Q1 = tháng 1–3/2027, Q4 = tháng 10–12/2027). Mức trưởng thành theo thang 1 tới 5 của Ngày 2.
 
-- Mức trưởng thành hiện tại (1 tới 5): 2, đã có văn bản và chức danh nhưng chưa áp dụng nhất quán.
-- Mức mục tiêu sau 12 tháng: 3, quy trình được định nghĩa và bắt buộc áp dụng, có bằng chứng.
-- Bằng chứng cho mức hiện tại: đã có RACI (`charter-v0.md` mục Vai trò), sổ đăng ký AI (`capstone/khung-ai/so-dang-ky-ai.csv`), chính sách (`capstone/khung-ai/chinh-sach-genai.md`). Chưa đạt 3 vì TD-07 lên sản xuất không có người duyệt và không kiểm thử lại (`du-lieu/nhat-ky-thay-doi.csv`); A05, A08, A11 đang chạy mà chưa kiểm định độc lập (sổ đăng ký AI); mô tả catalog được duyệt thật là 0/11 (`charter-v0.md` mục Glossary & catalog). Riêng chiều Chất lượng dữ liệu được chấm 4 ở `muc-truong-thanh.md`; mức chung lấy thấp hơn vì các chiều khác chưa chấm và vận hành AI còn hở.
+- Mức trưởng thành hiện tại (1 tới 5): 2, là trung vị của sáu chiều ở `muc-truong-thanh.md` (Chính sách và tiêu chuẩn 1; Vai trò, Cơ quan và quyết định, Bảo vệ dữ liệu cá nhân 2; Metadata và glossary 3; Chất lượng dữ liệu 4).
+- Mức mục tiêu sau 12 tháng: 3, quy trình được định nghĩa và bắt buộc áp dụng, có bằng chứng; chiều nâng trước là Chính sách và tiêu chuẩn.
+- Bằng chứng cho mức hiện tại: `capstone/van-hanh/muc-truong-thanh.md` (điểm và file từng chiều); đã có RACI (`charter-v0.md` mục Vai trò), sổ đăng ký AI (`capstone/khung-ai/so-dang-ky-ai.csv`) và bản nháp chính sách AI chưa ban hành. Chưa đạt 3 vì TD-07 lên sản xuất không có người duyệt và không kiểm thử lại (`du-lieu/nhat-ky-thay-doi.csv`); A05, A08, A11 đang chạy mà chưa kiểm định độc lập (sổ đăng ký AI); mô tả catalog được duyệt thật là 0/11 (`charter-v0.md` mục Glossary & catalog).
 - Ba việc nhóm chủ động KHÔNG làm trong 12 tháng này, và vì sao: (1) chưa xin chứng nhận ISO/IEC 42001, chỉ đối chiếu khoảng trống, vì kiểm soát cơ bản chưa chạy đủ để có bằng chứng; (2) chưa cho Trợ lý CaseCo tự thực hiện giao dịch (hoàn tiền, đổi tài khoản), vì kiểm soát đọc dữ liệu còn chưa vững; (3) chưa đưa A05, A08, A10 ra dùng ở EU trước khi xong đánh giá sự phù hợp, vì cả ba thuộc rủi ro cao theo EU AI Act.
 
 ## Năm ưu tiên (dùng cho phần bảo vệ)

@@ -4,8 +4,11 @@ Q1,Cảnh báo ngay khi trợ lý truy xuất hồ sơ khác chủ,AN_NINH,"Trư
 Q1,Ký phụ lục hợp đồng NovaLM bổ sung các điều khoản còn thiếu,PHAP_CHE,"7/7 điều khoản trong ngay-13/dieu-khoan-thieu.csv được ký trước 31/03/2027, gồm báo sự cố trong 4 giờ",Tỷ lệ sự cố nhà cung cấp được báo trong 4 giờ
 Q1,Kiểm định độc lập ba hệ thống cấp 3 đang chạy (A05; A08; A11),RR_AI,3/3 báo cáo kiểm định trình Ủy ban Quản trị AI trước 31/03/2027,
 Q1,Lập và nộp hồ sơ đánh giá chuyển dữ liệu cá nhân ra nước ngoài,DPO,3/3 chặng trong Charter có hồ sơ đã nộp hoặc đã dừng chuyển trước 31/01/2027,
+Q1,Steward từng bộ dữ liệu duyệt thật mô tả catalog,CHU_DL,Trước 02/03/2027: 11/11 mô tả có tên steward duyệt (hiện 0/11),
 Q2,Diễn tập sự cố mức 1 theo sổ tay và đào tạo nhân viên tuyến đầu,CHU_HT,"Trước 30/06/2027: khoanh vùng trong 30 phút và từ 95% nhân viên tuyến đầu đạt",Tỷ lệ nhân viên tuyến đầu đạt diễn tập nhận diện sự cố
 Q2,Đóng phát hiện từ ba báo cáo kiểm định độc lập,RR_AI,"Trước 30/06/2027: 100% phát hiện mức cao đã đóng hoặc được Ủy ban chấp nhận bằng văn bản",
+Q2,"Ban hành chính sách và tiêu chuẩn dữ liệu đầu tiên, bảng owner/steward/custodian và sơ đồ governance",CHU_DL,"Trước 30/06/2027: 1 chính sách và 1 tiêu chuẩn đã ký trong capstone/chinh-sach/, 100% bảng dữ liệu chính có owner",
+Q2,Hoàn thành hồ sơ đánh giá tác động xử lý dữ liệu cá nhân,DPO,Trước 30/06/2027: 1 hồ sơ theo Điều 21 Luật 91/2025/QH15 được ký,
 Q3,"Kiểm định công bằng, quản trị dữ liệu và đánh giá sự phù hợp cho DriverFast (A10)",RR_AI,"Trước 30/09/2027: DI giới tính từ 0,80 trở lên và hồ sơ đánh giá sự phù hợp hoàn tất",DI giới tính của DriverFast
 Q3,"Người xem lại trước khi khóa tài khoản, giữ tiền hay cắt thưởng tài xế (A05; A08)",RR_AI,"Trước 30/09/2027: 100% quyết định bất lợi có người xem lại và kênh khiếu nại",
 Q4,Diễn tập lại sự cố mức 1 và sửa sổ tay,AN_NINH,"1 diễn tập trong tháng 10/2027 khoanh vùng không quá 30 phút; sổ tay sửa trong 5 ngày làm việc",Tỷ lệ sự cố mức 1 khoanh vùng trong 30 phút
