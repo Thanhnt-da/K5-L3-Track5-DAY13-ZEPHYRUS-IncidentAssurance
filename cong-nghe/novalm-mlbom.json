@@ -3,35 +3,104 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "",
-    "component": {"type": "application", "name": "Trợ lý CaseCo", "version": ""}
+    "component": {
+      "type": "application",
+      "name": "Trợ lý CaseCo",
+      "version": "c7",
+      "bom-ref": "caseco-assistant"
+    }
   },
   "components": [
     {
       "type": "machine-learning-model",
       "bom-ref": "novalm",
       "name": "NovaLM",
-      "version": "",
-      "supplier": {"name": ""},
+      "version": "KHONG_RO",
+      "supplier": {
+        "name": "NovaLM"
+      },
       "modelCard": {
         "modelParameters": {
-          "approach": {"type": ""},
-          "task": "",
-          "architectureFamily": "",
-          "datasets": [],
-          "inputs": [],
-          "outputs": []
+          "task": "Sinh văn bản hỗ trợ khách hàng qua API"
         },
-        "quantitativeAnalysis": {"performanceMetrics": []},
         "considerations": {
-          "users": [],
-          "useCases": [],
-          "technicalLimitations": [],
-          "ethicalConsiderations": [],
-          "fairnessAssessments": []
+          "users": [
+            "Trợ lý CaseCo là bên gọi API theo hợp đồng"
+          ],
+          "useCases": [
+            "Trả lời câu hỏi chăm sóc khách hàng trong Trợ lý CaseCo"
+          ]
         }
-      }
+      },
+      "properties": [
+        {
+          "name": "caseco:data:processing-locations",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:model:training-datasets",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:model:performance-metrics",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:model:fairness-assessments",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:model:technical-limitations",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:model:architecture",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:contract:follow-up",
+          "value": "ngay-13/dieu-khoan-thieu.csv — BAO_TRUOC_DOI_MO_HINH, KHONG_HUAN_LUYEN, NOI_LUU_DU_LIEU, NHA_THAU_PHU, QUYEN_KIEM_TOAN"
+        },
+        {
+          "name": "caseco:evidence",
+          "value": "du-lieu/hop-dong-mau.md Điều 1, 4, 7 và 10"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "caseco-knowledge",
+      "name": "Kho tri thức của Trợ lý CaseCo",
+      "description": "Tài liệu chính sách công khai và hồ sơ khách hàng mô phỏng",
+      "properties": [
+        {
+          "name": "caseco:evidence",
+          "value": "du-lieu/kho-tri-thuc.csv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "caseco-guardrails",
+      "name": "Kiểm soát truy xuất và che dữ liệu CaseCo",
+      "version": "c7",
+      "description": "Kiểm tra quyền truy xuất bị tắt trong c7. Rào chắn che dữ liệu bật.",
+      "properties": [
+        {
+          "name": "caseco:evidence",
+          "value": "du-lieu/cau-hinh-c7.txt và TD-07 trong du-lieu/nhat-ky-thay-doi.csv"
+        }
+      ]
     }
   ],
-  "dependencies": []
+  "dependencies": [
+    {
+      "ref": "caseco-assistant",
+      "dependsOn": [
+        "novalm",
+        "caseco-knowledge",
+        "caseco-guardrails"
+      ]
+    }
+  ]
 }

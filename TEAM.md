@@ -58,8 +58,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @hann1holic
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Mình xây dựng ba KPI cho Ngày 13 và đưa cả ba vào bảng KPI capstone. Ở Bước 2, mình đối chiếu nhật ký để xác nhận 12 lượt lộ liên quan đến 10 khách, rồi thử chế độ `AN_TOAN`. Kết quả là 0/12 lượt còn lộ và 3/4 câu hỏi hợp lệ vẫn được trả lời. Mình cũng làm bộ đo precision/recall cho Bài A và kho che dữ liệu theo phiên cho Bài B.
+- Điều học được: Che số điện thoại vẫn có thể để lọt họ tên và địa chỉ nếu trợ lý đọc nhầm hồ sơ. Mình cần kiểm tra quyền ngay ở bước truy xuất và chạy lại bộ kiểm thử trên đúng cấu hình sắp triển khai. Khi chọn biện pháp khoanh vùng, mình cũng cần đo phần chức năng hợp lệ bị ảnh hưởng.
+
 ### @thanhnt-da
 
 - Việc đã làm:

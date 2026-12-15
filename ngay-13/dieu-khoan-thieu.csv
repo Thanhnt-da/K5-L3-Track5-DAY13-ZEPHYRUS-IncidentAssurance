@@ -1,4 +1,8 @@
 ma_dieu_khoan,vi_sao_can,cau_de_xuat
-…,…,…
-…,…,…
-…,…,…
+KHONG_HUAN_LUYEN,"Điều 4 cho phép cải thiện dịch vụ và chưa giới hạn việc tái sử dụng dữ liệu.","NovaLM chỉ xử lý dữ liệu CaseCo để cung cấp dịch vụ theo hợp đồng và không được sử dụng dữ liệu đầu vào, đầu ra hay nhật ký CaseCo để huấn luyện hoặc cải thiện mô hình nếu chưa có chấp thuận riêng bằng văn bản."
+NOI_LUU_DU_LIEU,"CaseCo chưa biết dữ liệu và bản sao lưu đi qua quốc gia nào.","NovaLM phải kê khai quốc gia lưu trữ và xử lý dữ liệu CaseCo, bao gồm nhật ký và bản sao lưu, trong phụ lục trước khi nhận dữ liệu và chỉ được thay đổi địa điểm sau khi CaseCo chấp thuận bằng văn bản."
+QUYEN_KIEM_TOAN,"Cam kết bảo mật chung chưa cho CaseCo quyền kiểm chứng các biện pháp đã triển khai.","NovaLM phải cung cấp báo cáo bảo đảm hằng năm và cho phép CaseCo hoặc kiểm toán viên do CaseCo chỉ định kiểm tra các biện pháp áp dụng cho dữ liệu CaseCo sau sự cố hoặc khi có nghi ngờ vi phạm."
+BAO_SU_CO,"Thời gian hợp lý tại Điều 6 không đủ để CaseCo chủ động xử lý theo đồng hồ thông báo.","NovaLM phải thông báo đầu mối sự cố CaseCo trong 4 giờ kể từ khi phát hiện sự cố ảnh hưởng hoặc có khả năng ảnh hưởng tới dữ liệu hay dịch vụ CaseCo và cập nhật phạm vi cùng biện pháp khoanh vùng khi có thông tin mới."
+NHA_THAU_PHU,"CaseCo cần biết bên nào khác được xử lý dữ liệu và ở đâu.","NovaLM phải công bố danh sách bên xử lý phụ, chức năng và địa điểm xử lý trước khi cung cấp dịch vụ, đồng thời báo trước ít nhất 30 ngày và có chấp thuận bằng văn bản của CaseCo trước khi thêm hoặc thay bên xử lý phụ."
+BAO_TRUOC_DOI_MO_HINH,"Điều 10 cho phép đổi phiên bản mà CaseCo chưa kiểm thử lại các rào chắn.","NovaLM phải báo trước ít nhất 30 ngày về việc đổi hoặc ngừng phiên bản mô hình, cung cấp phiên bản thử nghiệm và giữ phiên bản hiện tại cho đến khi CaseCo duyệt kết quả kiểm thử tại cổng phát hành."
+RUT_LUI,"Điều 8 quy định thời hạn chấm dứt nhưng chưa quy định cách lấy lại và xóa dữ liệu.","Trong 30 ngày kể từ ngày chấm dứt, NovaLM phải trả dữ liệu CaseCo theo định dạng đã thỏa thuận, xóa các bản sao khỏi hệ thống của mình và các bên xử lý phụ, rồi xác nhận bằng văn bản hoặc liệt kê các bản sao bắt buộc phải lưu cùng hạn xóa."

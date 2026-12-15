@@ -53,30 +53,80 @@ def chuoi_bam(cac_dong: list[bytes]) -> list[bytes]:
 def diem_kiem(cac_dong: list[bytes]) -> dict:
     """TODO T9. Trả về {"kich_thuoc": n, "dau_chuoi": hex của h_n, "goc_merkle": hex của goc_merkle(cac_dong)}.
     Nếu goc_merkle (T10) chưa làm, để "goc_merkle": None."""
-    raise NotImplementedError("T9: viết diem_kiem")
+    chuoi = chuoi_bam(cac_dong)
+    return {
+        "kich_thuoc": len(cac_dong),
+        "dau_chuoi": (chuoi[-1] if chuoi else bytes(32)).hex(),
+        "goc_merkle": goc_merkle(cac_dong).hex(),
+    }
 
 
 def kiem_voi_nhan_chung(diem_cu: dict, cac_dong_moi: list[bytes]) -> tuple[bool, str]:
     """TODO T9. Nhật ký hiện tại có phải là bản cũ **chỉ được nối thêm** vào cuối không?
     Trả về (True, "") nếu đúng; (False, lý do) nếu nhật ký bị cắt cụt hoặc có dòng trong phần cũ bị sửa.
     Lý do là một câu tiếng Việt nói rõ đã phát hiện điều gì."""
-    raise NotImplementedError("T9: viết kiem_voi_nhan_chung")
+    n = diem_cu.get("kich_thuoc")
+    if type(n) is not int or n < 0 or not isinstance(diem_cu.get("dau_chuoi"), str):
+        return False, "Điểm kiểm của nhân chứng không hợp lệ."
+    if len(cac_dong_moi) < n:
+        return False, "Nhật ký đã bị cắt ngắn so với điểm kiểm."
+
+    diem = diem_kiem(cac_dong_moi[:n])
+    if diem["dau_chuoi"] != diem_cu["dau_chuoi"]:
+        return False, "Chuỗi băm của phần nhật ký cũ đã thay đổi."
+    goc_cu = diem_cu.get("goc_merkle")
+    if goc_cu is not None and diem["goc_merkle"] != goc_cu:
+        return False, "Gốc Merkle của phần nhật ký cũ không khớp điểm kiểm."
+    return True, ""
+
+
+def _vi_tri_tach(n: int) -> int:
+    return 1 << ((n - 1).bit_length() - 1)
 
 
 def goc_merkle(cac_dong: list[bytes]) -> bytes:
     """TODO T10. Gốc cây Merkle theo quy ước ở đầu file."""
-    raise NotImplementedError("T10: viết goc_merkle")
+    if not cac_dong:
+        return hashlib.sha256().digest()
+    if len(cac_dong) == 1:
+        return bam_la(cac_dong[0])
+    k = _vi_tri_tach(len(cac_dong))
+    return bam_nut(goc_merkle(cac_dong[:k]), goc_merkle(cac_dong[k:]))
 
 
 def bang_chung(cac_dong: list[bytes], i: int) -> list[bytes]:
     """TODO T10. Bằng chứng có mặt (inclusion proof) của lá thứ i (đếm từ 0): danh sách băm anh em từ dưới lên,
     đủ để người chỉ có lá i, i, n và gốc tự tính lại gốc. Độ dài không quá ceil(log2 n)."""
-    raise NotImplementedError("T10: viết bang_chung")
+    n = len(cac_dong)
+    if not 0 <= i < n:
+        raise IndexError("Chỉ mục lá ngoài cây.")
+    if n == 1:
+        return []
+    k = _vi_tri_tach(n)
+    if i < k:
+        return bang_chung(cac_dong[:k], i) + [goc_merkle(cac_dong[k:])]
+    return bang_chung(cac_dong[k:], i - k) + [goc_merkle(cac_dong[:k])]
 
 
 def kiem_bang_chung(du_lieu: bytes, i: int, n: int, bc: list[bytes], goc: bytes) -> bool:
     """TODO T10. Kiểm bằng chứng mà không cần các lá khác. Xem thuật toán ở RFC 9162 mục 2.1.3.2."""
-    raise NotImplementedError("T10: viết kiem_bang_chung")
+    if not 0 <= i < n:
+        return False
+    goc_tinh = bam_la(du_lieu)
+    la, nut_cuoi = i, n - 1
+    for anh_em in bc:
+        if nut_cuoi == 0 or not isinstance(anh_em, bytes) or len(anh_em) != 32:
+            return False
+        if la % 2 or la == nut_cuoi:
+            goc_tinh = bam_nut(anh_em, goc_tinh)
+            while la and la % 2 == 0:
+                la >>= 1
+                nut_cuoi >>= 1
+        else:
+            goc_tinh = bam_nut(goc_tinh, anh_em)
+        la >>= 1
+        nut_cuoi >>= 1
+    return nut_cuoi == 0 and goc_tinh == goc
 
 
 def main() -> int:

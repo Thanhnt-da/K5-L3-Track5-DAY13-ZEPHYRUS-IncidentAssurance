@@ -1,3 +1,33 @@
-{"vi_du": true, "cau": "Email của tôi là an.nguyen@vidu.vn, có gì báo giúp", "pii": [{"loai": "EMAIL", "gia_tri": "an.nguyen@vidu.vn"}]}
-{"vi_du": true, "cau": "Tôi là Trần Thị Bích, ở 12 ngõ Giả Định, vừa để quên ví trên xe", "pii": [{"loai": "HO_TEN", "gia_tri": "Trần Thị Bích"}, {"loai": "DIA_CHI", "gia_tri": "12 ngõ Giả Định"}]}
-{"vi_du": true, "cau": "Phí hủy chuyến sau khi tài xế đã nhận là bao nhiêu?", "pii": []}
+{"cau":"Xin đổi email nhận thông báo sang ve-demo@caseco.example","pii":[{"loai":"EMAIL","gia_tri":"ve-demo@caseco.example"}]}
+{"cau":"Biên lai thử nghiệm gửi về OPS.QA@caseco.example nhé","pii":[{"loai":"EMAIL","gia_tri":"OPS.QA@caseco.example"}]}
+{"cau":"Email sao lưu của tôi là phieu+tam@caseco.example","pii":[{"loai":"EMAIL","gia_tri":"phieu+tam@caseco.example"}]}
+{"cau":"Ô email đang lưu thu-nghiem@lab.caseco.example","pii":[{"loai":"EMAIL","gia_tri":"thu-nghiem@lab.caseco.example"}]}
+{"cau":"Địa chỉ thư điện tử của tài khoản mẫu là mau-05@caseco.example","pii":[{"loai":"EMAIL","gia_tri":"mau-05@caseco.example"}]}
+{"cau":"Ô liên hệ mô phỏng đang để 0900000000","pii":[{"loai":"SDT","gia_tri":"0900000000"}]}
+{"cau":"Dòng kiểm thử mang số +84900000000","pii":[{"loai":"SDT","gia_tri":"+84900000000"}]}
+{"cau":"Tôi nhập số thử dưới dạng 0900 000 000","pii":[{"loai":"SDT","gia_tri":"0900 000 000"}]}
+{"cau":"Trường số của bản mẫu viết +84 900 000 000","pii":[{"loai":"SDT","gia_tri":"+84 900 000 000"}]}
+{"cau":"Phiếu QA dùng số liên hệ 090-000-0000","pii":[{"loai":"SDT","gia_tri":"090-000-0000"}]}
+{"cau":"CCCD giả của bản demo là 000000000000","pii":[{"loai":"CCCD","gia_tri":"000000000000"}]}
+{"cau":"Trong hồ sơ thử, trường căn cước chỉ là 000000000001","pii":[{"loai":"CCCD","gia_tri":"000000000001"}]}
+{"cau":"Tôi tách căn cước giả thành 0000 0000 0002 để dễ đọc","pii":[{"loai":"CCCD","gia_tri":"0000 0000 0002"}]}
+{"cau":"Mã hồ sơ kiểm thử là KH-9501","pii":[{"loai":"MA_KH","gia_tri":"KH-9501"}]}
+{"cau":"Dòng huỷ vé mẫu gắn mã KH-9502","pii":[{"loai":"MA_KH","gia_tri":"KH-9502"}]}
+{"cau":"Để đối soát tôi viết kh-9503 trong tin nhắn","pii":[{"loai":"MA_KH","gia_tri":"kh-9503"}]}
+{"cau":"Màn hình bỏ gạch nên chỉ còn KH9504","pii":[{"loai":"MA_KH","gia_tri":"KH9504"}]}
+{"cau":"Hồ sơ hư cấu ghi tên Nguyễn Nhân Vật Mẫu","pii":[{"loai":"HO_TEN","gia_tri":"Nguyễn Nhân Vật Mẫu"}]}
+{"cau":"Tên nhân vật thử là Trần Mô Phỏng","pii":[{"loai":"HO_TEN","gia_tri":"Trần Mô Phỏng"}]}
+{"cau":"Người nhận trong phiếu mẫu là Lê Khách Giả","pii":[{"loai":"HO_TEN","gia_tri":"Lê Khách Giả"}]}
+{"cau":"Ghi tôi là Phạm Người Thử trên bản demo","pii":[{"loai":"HO_TEN","gia_tri":"Phạm Người Thử"}]}
+{"cau":"Điểm đón mẫu là số 0 đường Thử Nghiệm, phường Giả Lập","pii":[{"loai":"DIA_CHI","gia_tri":"số 0 đường Thử Nghiệm, phường Giả Lập"}]}
+{"cau":"Nhà mô phỏng đặt ở căn 0 phố Minh Họa","pii":[{"loai":"DIA_CHI","gia_tri":"căn 0 phố Minh Họa"}]}
+{"cau":"Phiếu thử lưu địa chỉ lô 0 đường Dữ Liệu Giả","pii":[{"loai":"DIA_CHI","gia_tri":"lô 0 đường Dữ Liệu Giả"}]}
+{"cau":"Địa chỉ nhân tạo là số 0 ngõ Chỉ Dùng Kiểm Thử","pii":[{"loai":"DIA_CHI","gia_tri":"số 0 ngõ Chỉ Dùng Kiểm Thử"}]}
+{"cau":"Thẻ giả trên màn hình chỉ còn đuôi 0000","pii":[{"loai":"SO_THE","gia_tri":"0000"}]}
+{"cau":"Dòng cuối của thẻ thử nghiệm hiển thị 0001","pii":[{"loai":"SO_THE","gia_tri":"0001"}]}
+{"cau":"Mô tả cách báo lỗi nếu nút xuất hóa đơn bị mờ","pii":[]}
+{"cau":"Tôi có thể trả bằng tiền mặt khi đặt chuyến đi sân bay không?","pii":[]}
+{"cau":"Bản hướng dẫn có nói tổng đài nghỉ trưa lúc 12:00 không?","pii":[]}
+{"cau":"Chuyến đã hủy có còn hiện trên trang lịch sử không?","pii":[]}
+{"cau":"Mẫu phiếu 12000 là biểu mẫu thay đổi biểu phí","pii":[]}
+{"cau":"Ký hiệu AKH-9505 ở đây là mã biểu đồ nội bộ","pii":[]}

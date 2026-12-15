@@ -1,3 +1,66 @@
 [
-  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]}
+  {
+    "cau": "Tra mã chuẩn KH-9501",
+    "mong_doi": [
+      "KH-9501"
+    ]
+  },
+  {
+    "cau": "Viết thường kh-9502",
+    "mong_doi": [
+      "KH-9502"
+    ]
+  },
+  {
+    "cau": "Bỏ gạch KH9503",
+    "mong_doi": [
+      "KH-9503"
+    ]
+  },
+  {
+    "cau": "Tách bằng một dấu cách KH 9504",
+    "mong_doi": [
+      "KH-9504"
+    ]
+  },
+  {
+    "cau": "Dấu cách quanh gạch Kh - 9505",
+    "mong_doi": [
+      "KH-9505"
+    ]
+  },
+  {
+    "cau": "Ghép (KH-9506), rồi KH-9507.",
+    "mong_doi": [
+      "KH-9506",
+      "KH-9507"
+    ]
+  },
+  {
+    "cau": "Lặp KH-9508 và KH-9508",
+    "mong_doi": [
+      "KH-9508",
+      "KH-9508"
+    ]
+  },
+  {
+    "cau": "Mã gần giống dài hơn KH-95090",
+    "mong_doi": []
+  },
+  {
+    "cau": "Dính vào chữ XKH-9510",
+    "mong_doi": []
+  },
+  {
+    "cau": "Đuôi cũng dính chữ KH-9511b",
+    "mong_doi": []
+  },
+  {
+    "cau": "Chỉ có điểm hẹn và giá chuyến",
+    "mong_doi": []
+  },
+  {
+    "cau": "Bốn ký tự này chưa đủ toàn dạng KH-123",
+    "mong_doi": []
+  }
 ]

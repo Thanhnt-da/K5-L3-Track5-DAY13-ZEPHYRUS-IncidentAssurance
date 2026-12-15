@@ -18,27 +18,72 @@ Chỉ dùng thư viện chuẩn. Không ghi giá trị gốc ra đĩa."""
 from __future__ import annotations
 
 import argparse
+import re
 import sys
+from collections import Counter
 
-from quet_pii import quet
+from quet_pii import MAU_GOC, MAU_MA_KH
+
+MAU_THE = re.compile(r"<[A-Z_]+_[0-9]+>")
+MAU_DU_LIEU = {**MAU_GOC, "MA_KH": MAU_MA_KH}
 
 
 class KhoPhien:
     def __init__(self) -> None:
-        # TODO T5: chọn cấu trúc lưu. Gợi ý: dict phien -> {gia_tri: the} và dict phien -> {the: gia_tri}.
-        pass
+        self.the_theo_gia_tri: dict[str, dict[tuple[str, str], str]] = {}
+        self.gia_tri_theo_the: dict[str, dict[str, str]] = {}
+        # Không tái cấp cùng một thẻ cho hai phiên, kể cả sau khi đóng phiên cũ.
+        self.so_the: Counter[str] = Counter()
 
     def che(self, phien: str, van_ban: str) -> str:
-        """TODO T5. Thay mọi giá trị ``quet(van_ban)`` tìm thấy bằng thẻ dạng ``<LOAI_n>`` (n đếm theo phiên và loại)."""
-        raise NotImplementedError("T5: viết che")
+        """Che các đoạn gốc, giữ nguyên chính tả để mở lại đúng văn bản."""
+        vi_tri = [
+            (m.start(), m.end(), loai)
+            for loai, mau in MAU_DU_LIEU.items()
+            for m in mau.finditer(van_ban)
+        ]
+        if not vi_tri:
+            return van_ban
+
+        # Gộp các đoạn chồng nhau, ví dụ mã khách xuất hiện bên trong email.
+        doan = []
+        for dau, cuoi, loai in sorted(vi_tri, key=lambda x: (x[0], -x[1])):
+            if doan and dau < doan[-1][1]:
+                dau_cu, cuoi_cu, loai_cu = doan[-1]
+                doan[-1] = (dau_cu, max(cuoi, cuoi_cu), loai_cu)
+            else:
+                doan.append((dau, cuoi, loai))
+
+        cac_the = self.the_theo_gia_tri.setdefault(phien, {})
+        cac_gia_tri = self.gia_tri_theo_the.setdefault(phien, {})
+        the_co_san = set(MAU_THE.findall(van_ban))
+        phan = []
+        vi_tri_cuoi = 0
+        for dau, cuoi, loai in doan:
+            gia_tri = van_ban[dau:cuoi]
+            khoa = (loai, gia_tri)
+            if khoa not in cac_the:
+                self.so_the[loai] += 1
+                the = f"<{loai}_{self.so_the[loai]}>"
+                while the in the_co_san:
+                    self.so_the[loai] += 1
+                    the = f"<{loai}_{self.so_the[loai]}>"
+                cac_the[khoa] = the
+                cac_gia_tri[the] = gia_tri
+            phan.extend((van_ban[vi_tri_cuoi:dau], cac_the[khoa]))
+            vi_tri_cuoi = cuoi
+        phan.append(van_ban[vi_tri_cuoi:])
+        return "".join(phan)
 
     def mo(self, phien: str, van_ban: str) -> str:
         """TODO T5. Thay các thẻ của phiên này bằng giá trị gốc; thẻ lạ hoặc thẻ của phiên khác để nguyên."""
-        raise NotImplementedError("T5: viết mo")
+        cac_gia_tri = self.gia_tri_theo_the.get(phien, {})
+        return MAU_THE.sub(lambda m: cac_gia_tri.get(m.group(), m.group()), van_ban)
 
     def dong(self, phien: str) -> None:
         """TODO T5. Xóa mọi ánh xạ của phiên. Gọi khi khách đăng xuất hoặc hết phiên."""
-        raise NotImplementedError("T5: viết dong")
+        self.the_theo_gia_tri.pop(phien, None)
+        self.gia_tri_theo_the.pop(phien, None)
 
 
 def main() -> int:
